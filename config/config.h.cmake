@@ -49,4 +49,4 @@ obtained via the Tracker/Patches link in the SourceForge cppunit page
 #cmakedefine01 CPPUNIT_USE_TYPEINFO_NAME
 
 /* Version number of package */
-#cmakedefine CPPUNIT_VERSION
+#define CPPUNIT_VERSION "@CPPUNIT_VERSION@"
